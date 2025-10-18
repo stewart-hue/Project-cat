@@ -1,0 +1,153 @@
+body{
+    background-color: rgb(216, 226, 226);
+    /* overflow: hidden; */
+    margin: 0;
+}
+
+.Page1{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.Kca{
+    height: 40%;
+    width: 100%;
+    background-color: rgba(30, 25, 49, 0.932);
+    /* border-radius: 80px; */
+      border-bottom-left-radius: 75px;
+      border-bottom-right-radius: 75px;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+
+}
+
+.Top{
+    height: 40%;
+    width: 100%;
+    /* background-color: rosybrown; */
+    display: flex;
+
+}
+
+.Top img{
+    margin-left: 5%;
+    margin-top: 1%;
+    background-color: aliceblue;
+    /* width: 150px; */
+    border-radius: 40px;
+}
+
+.Top h1{
+    color: white;
+    font-style: italic;
+    font-weight: 400;
+    font-weight: bold;
+    margin-top: 2.5%;
+    margin-left: 3%;
+}
+
+.Bottom{
+    height: 50%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+                                                                                                                                                                                                                                                       
+ .Bottom p{
+    color: white;
+    font-style: normal;
+    font-size: 25px;
+    margin-left: 5%;
+ }
+
+
+ .Bottom button{
+    height: 30%;
+    width: 14%;
+    background-color: rgba(66, 172, 101, 0.904);
+    color: white;
+    margin-left: 5%;
+    border-radius: 12px;
+    font-size: larger;
+    border: none;
+
+
+ }
+
+ .Docu{
+    height: 50%;
+    width: 100%;
+    /* background-color: rgb(44, 114, 114); */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+ }
+
+ .skills{
+    height: 100%;
+    width: 30%;
+    /* background-color: antiquewhite; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 4%;
+
+ }
+
+ .skills h4{
+    font-size: 28px;
+ }
+
+ .skills p{
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(71, 69, 69);
+ }
+
+ .study{
+    height: 100%;
+    width: 30%;
+    /* background-color: rgb(255, 162, 40); */
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+ }
+
+ .study h4{
+    font-size: 28px;
+ }
+
+
+ .study p{
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(61, 58, 58);
+ }
+
+ .brand{
+    height: 100%;
+    width: 30%;
+    /* background-color: rgb(215, 250, 217); */
+     display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+ }
+
+ .brand h4{
+    font-size: 28px;
+ }
+
+
+ .brand p{
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(53, 50, 50);
+ }
